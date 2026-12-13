@@ -2,7 +2,7 @@
 
 A custom point-to-point soldered **power distribution hub** built on a perforated (zero) PCB to step down an **11.1V (3S) Li-ion battery pack** into two independent, regulated **5V DC** power rails for microcontrollers, sensors, and servo/actuator loads.
 
-![Dual 5V Buck Converter Board Test](images/power-board-test.jpg)
+![Dual 5V Buck Converter Board Test](Prototype.jpg)
 
 ---
 
